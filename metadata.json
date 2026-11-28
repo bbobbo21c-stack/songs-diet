@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix 스위치온 다이어트 메이트 (교대근무 맞춤형)",
+  "description": "박용우 박사의 4주 스위치온 다이어트 공식 가이드와 교대근무(주간/야간/당직/휴무) 맞춤형 식사·쉐이크 알림 시간표, 1일차~4주차 식단 가이드, 14시간 공복 타이머, 체중·습관 기록 모바일 웹앱",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
